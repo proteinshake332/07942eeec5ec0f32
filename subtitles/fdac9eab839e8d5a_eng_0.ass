@@ -1,0 +1,446 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.67,0:00:10.04,Default,,0,0,0,,Which is why we are\Ngathered here on this day,
+Dialogue: 0,0:00:10.03,0:00:14.00,Default,,0,0,0,,the one year anniversary\Nof the meteor's impact.
+Dialogue: 0,0:00:14.00,0:00:15.90,Default,,0,0,0,,Adjusting to this\Nstrange new world
+Dialogue: 0,0:00:15.90,0:00:17.90,Default,,0,0,0,,has been difficult\Nfor all of us.
+Dialogue: 0,0:00:17.90,0:00:18.87,Default,,0,0,0,,[Snoring]
+Dialogue: 0,0:00:18.87,0:00:20.24,Default,,0,0,0,,[Groans, mumbles]
+Dialogue: 0,0:00:20.23,0:00:22.30,Default,,0,0,0,,Fortunately, we have had help
+Dialogue: 0,0:00:22.30,0:00:25.60,Default,,0,0,0,,from 6 extraordinary individuals
+Dialogue: 0,0:00:25.60,0:00:26.67,Default,,0,0,0,,yeah!
+Dialogue: 0,0:00:26.67,0:00:28.90,Default,,0,0,0,,Who have watched over\Nand protected us.
+Dialogue: 0,0:00:28.90,0:00:31.73,Default,,0,0,0,,And now to accept\Nthis small token
+Dialogue: 0,0:00:31.73,0:00:33.66,Default,,0,0,0,,of our appreciation...
+Dialogue: 0,0:00:33.67,0:00:35.44,Default,,0,0,0,,Thank you.\NThank you.
+Dialogue: 0,0:00:35.43,0:00:37.10,Default,,0,0,0,,You know, there are so\Nmany people in my life
+Dialogue: 0,0:00:37.10,0:00:38.50,Default,,0,0,0,,who have made this incredible
+Dialogue: 0,0:00:38.50,0:00:40.33,Default,,0,0,0,,honor possible.\NBut enough about them.
+Dialogue: 0,0:00:40.33,0:00:42.23,Default,,0,0,0,,As you know, there is\Na lot of hard work...
+Dialogue: 0,0:00:42.23,0:00:44.70,Default,,0,0,0,,This is for the\Nteam's leader...
+Dialogue: 0,0:00:44.70,0:00:46.13,Default,,0,0,0,,Ace bunny.
+Dialogue: 0,0:00:46.13,0:00:48.06,Default,,0,0,0,,[Cheers and applause]
+Dialogue: 0,0:00:48.07,0:00:49.40,Default,,0,0,0,,Thank you very much, mayor.
+Dialogue: 0,0:00:49.40,0:00:51.07,Default,,0,0,0,,Good thing it's not everyday
+Dialogue: 0,0:00:51.07,0:00:53.44,Default,,0,0,0,,that destruction\Nreigns down... Upon us?
+Dialogue: 0,0:00:53.43,0:00:56.10,Default,,0,0,0,,Great. A hailstorm and me\Nwithout my umbrella.
+Dialogue: 0,0:00:56.10,0:00:58.07,Default,,0,0,0,,This isn't hail.
+Dialogue: 0,0:00:58.07,0:00:59.37,Default,,0,0,0,,These are rock pellets.
+Dialogue: 0,0:00:59.37,0:01:01.14,Default,,0,0,0,,They're not even\Nfrom this planet.
+Dialogue: 0,0:01:01.13,0:01:02.50,Default,,0,0,0,,It's a meteor shower.
+Dialogue: 0,0:01:02.50,0:01:05.37,Default,,0,0,0,,And I don't think\Nan umbrella's gonna help.
+Dialogue: 0,0:01:10.87,0:01:13.77,Default,,0,0,0,,Zodavia: In the year 2772,
+Dialogue: 0,0:01:13.77,0:01:16.80,Default,,0,0,0,,a meteor strikes the city\Nplanet of acmetropolis,
+Dialogue: 0,0:01:16.80,0:01:18.37,Default,,0,0,0,,knocking it off its axis.
+Dialogue: 0,0:01:18.37,0:01:21.54,Default,,0,0,0,,This cosmic event releases\Nsupernatural forces
+Dialogue: 0,0:01:21.53,0:01:25.76,Default,,0,0,0,,unleashing a new kind\Nof hero... The loonatics.
+Dialogue: 0,0:02:10.27,0:02:12.57,Default,,0,0,0,,Ace: Hit it, loonatics.\NWe got people to save.
+Dialogue: 0,0:02:12.57,0:02:14.60,Default,,0,0,0,,Ugh! Unh!
+Dialogue: 0,0:02:14.60,0:02:15.80,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:02:15.80,0:02:17.43,Default,,0,0,0,,Ugh! Unh!
+Dialogue: 0,0:02:18.07,0:02:20.87,Default,,0,0,0,,Mayor: Oh! Oh! Aah!
+Dialogue: 0,0:02:20.87,0:02:23.77,Default,,0,0,0,,I thought the weather\Ncalled for only partly rocky.
+Dialogue: 0,0:02:23.77,0:02:25.34,Default,,0,0,0,,Unh!
+Dialogue: 0,0:02:25.33,0:02:28.10,Default,,0,0,0,,Rev, fetch my\Nneutron Cannon.
+Dialogue: 0,0:02:30.43,0:02:32.40,Default,,0,0,0,,You didn't say if you\Nwanted the diffraction neutron\NCannon,
+Dialogue: 0,0:02:32.40,0:02:33.57,Default,,0,0,0,,or the beam-starter\Nneutron Cannon,
+Dialogue: 0,0:02:33.57,0:02:36.17,Default,,0,0,0,,or the one that goes\N``dah-dah-dah-dah.``
+Dialogue: 0,0:02:41.13,0:02:45.63,Default,,0,0,0,,That hurts.\NUhh! Uhh!
+Dialogue: 0,0:02:45.63,0:02:48.33,Default,,0,0,0,,Ha ha! How's that\Nfor mind over matter.
+Dialogue: 0,0:02:48.33,0:02:51.80,Default,,0,0,0,,Slam, set your spin cycle\Non suction!
+Dialogue: 0,0:02:56.53,0:02:57.93,Default,,0,0,0,,Rev: All aboard.\NRev runner express
+Dialogue: 0,0:02:57.93,0:02:59.70,Default,,0,0,0,,coming through.\NOk, ladies and gents,
+Dialogue: 0,0:02:59.70,0:03:02.23,Default,,0,0,0,,no need to pack your bags,\Nwe're all traveling light.
+Dialogue: 0,0:03:02.23,0:03:04.10,Default,,0,0,0,,- Aah! Aah!\N- Have no fear.
+Dialogue: 0,0:03:05.07,0:03:06.57,Default,,0,0,0,,Mayor, your life
+Dialogue: 0,0:03:06.57,0:03:09.74,Default,,0,0,0,,has just been officially\Nsaved by danger duck.
+Dialogue: 0,0:03:09.73,0:03:11.16,Default,,0,0,0,,Thanks!
+Dialogue: 0,0:03:11.17,0:03:12.70,Default,,0,0,0,,[Crash]\NUhh!
+Dialogue: 0,0:03:12.70,0:03:13.83,Default,,0,0,0,,Kinda.
+Dialogue: 0,0:03:15.93,0:03:19.53,Default,,0,0,0,,Ace: Ok, tech, time to\Nmake with the big words.
+Dialogue: 0,0:03:19.53,0:03:20.70,Default,,0,0,0,,[Beep]
+Dialogue: 0,0:03:20.70,0:03:22.10,Default,,0,0,0,,Tech: The meteor that hit\Nacmetropolis a year ago
+Dialogue: 0,0:03:22.10,0:03:23.50,Default,,0,0,0,,was only a trial run.
+Dialogue: 0,0:03:23.50,0:03:27.67,Default,,0,0,0,,This one is 500 times\Nthe size of the original.
+Dialogue: 0,0:03:27.67,0:03:30.94,Default,,0,0,0,,Ace: Kinda make you miss\Nthe good old days, huh?
+Dialogue: 0,0:03:30.93,0:03:32.50,Default,,0,0,0,,Oh, great!\NWhen the next one hits,
+Dialogue: 0,0:03:32.50,0:03:34.53,Default,,0,0,0,,{\i1}everyone{\i0}\Nwill have\Nsuper powers. Ha!
+Dialogue: 0,0:03:34.53,0:03:36.23,Default,,0,0,0,,I don't need that\Nkind of competition.
+Dialogue: 0,0:03:36.23,0:03:37.36,Default,,0,0,0,,After this one hits,
+Dialogue: 0,0:03:37.37,0:03:40.24,Default,,0,0,0,,there won'tbe anyone, period.
+Dialogue: 0,0:03:40.23,0:03:43.56,Default,,0,0,0,,You're absolutely right, Lexi.
+Dialogue: 0,0:03:43.57,0:03:46.30,Default,,0,0,0,,Which is why you have\Nto journey into space
+Dialogue: 0,0:03:46.30,0:03:49.17,Default,,0,0,0,,before that meteor\Nhits acmetropolis.
+Dialogue: 0,0:03:49.17,0:03:51.50,Default,,0,0,0,,Well, don't worry\Nyour wealthy little head,
+Dialogue: 0,0:03:51.50,0:03:53.97,Default,,0,0,0,,boss lady.\NWe laugh at danger.
+Dialogue: 0,0:03:53.97,0:03:55.34,Default,,0,0,0,,Ha ha ha ha ha!
+Dialogue: 0,0:03:55.33,0:03:57.43,Default,,0,0,0,,Besides, what's so scary\Nabout a little space voyage?
+Dialogue: 0,0:03:57.43,0:03:59.86,Default,,0,0,0,,Well, there's cosmic rays,\Nair loss, engine failures,
+Dialogue: 0,0:03:59.87,0:04:02.24,Default,,0,0,0,,zero gravity, deadly aliens,\Nblack holes, supernovas...
+Dialogue: 0,0:04:02.23,0:04:05.36,Default,,0,0,0,,[Sighs] See?\NLaughing already.
+Dialogue: 0,0:04:05.37,0:04:07.57,Default,,0,0,0,,Zodavia out.
+Dialogue: 0,0:04:09.97,0:04:12.44,Default,,0,0,0,,Uhh! Hyah!
+Dialogue: 0,0:04:23.83,0:04:26.76,Default,,0,0,0,,Lexi: Engaging\Nanti-gravity sensors.
+Dialogue: 0,0:04:27.50,0:04:29.23,Default,,0,0,0,,Couldn't sleep, huh?
+Dialogue: 0,0:04:29.23,0:04:31.06,Default,,0,0,0,,I usually count sheep,\Nbut that's just me.
+Dialogue: 0,0:04:31.07,0:04:33.27,Default,,0,0,0,,This is the biggest\Nmission we've ever been on.
+Dialogue: 0,0:04:33.27,0:04:35.64,Default,,0,0,0,,Gotta be ready\Nfor anything.
+Dialogue: 0,0:04:36.97,0:04:39.04,Default,,0,0,0,,Oh, you always\Nland on your feet.
+Dialogue: 0,0:04:39.03,0:04:41.83,Default,,0,0,0,,I've had a lot of practice.
+Dialogue: 0,0:04:44.57,0:04:46.50,Default,,0,0,0,,No!
+Dialogue: 0,0:04:46.50,0:04:48.13,Default,,0,0,0,,[Gasps]
+Dialogue: 0,0:04:48.13,0:04:51.46,Default,,0,0,0,,Computerized voice:\NDestroy humanity. Destroy.
+Dialogue: 0,0:04:51.47,0:04:53.20,Default,,0,0,0,,Woman: Aah!
+Dialogue: 0,0:04:53.20,0:04:55.80,Default,,0,0,0,,Sorry, bucket boy.
+Dialogue: 0,0:04:55.80,0:04:57.10,Default,,0,0,0,,Not today.
+Dialogue: 0,0:04:57.10,0:05:00.17,Default,,0,0,0,,Destroy humanity. Destroy.
+Dialogue: 0,0:05:00.17,0:05:02.27,Default,,0,0,0,,Man: And... Cut!
+Dialogue: 0,0:05:02.27,0:05:04.87,Default,,0,0,0,,Oh! Ho ho!\NVan, babe!
+Dialogue: 0,0:05:04.87,0:05:06.70,Default,,0,0,0,,Faboo!\NHa ha ha!
+Dialogue: 0,0:05:06.70,0:05:09.30,Default,,0,0,0,,Take a break while we shoot\Nthe fight scene, hmm? Ha ha!
+Dialogue: 0,0:05:09.30,0:05:11.27,Default,,0,0,0,,Where's that stunt rabbit?!
+Dialogue: 0,0:05:11.27,0:05:13.44,Default,,0,0,0,,Yeah, that would\Nbe stunt bunny.
+Dialogue: 0,0:05:13.43,0:05:14.36,Default,,0,0,0,,Whatever.
+Dialogue: 0,0:05:14.37,0:05:16.80,Default,,0,0,0,,Now, like we rehearsed, hmm?
+Dialogue: 0,0:05:16.80,0:05:18.50,Default,,0,0,0,,Whoa! Slow down there, doc.
+Dialogue: 0,0:05:18.50,0:05:20.47,Default,,0,0,0,,See, I got some ideas\Nyou're gonna love.
+Dialogue: 0,0:05:20.47,0:05:22.04,Default,,0,0,0,,Now, when the\Nrobot comes at me,
+Dialogue: 0,0:05:22.03,0:05:24.13,Default,,0,0,0,,how about I do\Nsome of these, huh?
+Dialogue: 0,0:05:24.13,0:05:26.86,Default,,0,0,0,,Hyah! Couple of those...\NAnd one of these!
+Dialogue: 0,0:05:26.87,0:05:28.67,Default,,0,0,0,,Hyah!
+Dialogue: 0,0:05:28.67,0:05:30.24,Default,,0,0,0,,No.\N[Chuckles]
+Dialogue: 0,0:05:30.23,0:05:31.36,Default,,0,0,0,,[Record scratches]
+Dialogue: 0,0:05:31.37,0:05:33.64,Default,,0,0,0,,You see,\N{\i1}I{\i0}\Nam\Nthe director,
+Dialogue: 0,0:05:33.63,0:05:35.56,Default,,0,0,0,,which makes me the boss,
+Dialogue: 0,0:05:35.57,0:05:38.54,Default,,0,0,0,,and that means\N{\i1}you{\i0}\Ndo the scene
+Dialogue: 0,0:05:38.53,0:05:42.30,Default,,0,0,0,,the way I tell you\Nto do the scene.
+Dialogue: 0,0:05:43.77,0:05:46.50,Default,,0,0,0,,And... action!
+Dialogue: 0,0:05:46.50,0:05:48.07,Default,,0,0,0,,Huh? Uhh!
+Dialogue: 0,0:05:48.07,0:05:50.07,Default,,0,0,0,,Ow! Ow! Ow!
+Dialogue: 0,0:05:50.07,0:05:52.07,Default,,0,0,0,,Stop it! No!
+Dialogue: 0,0:05:52.07,0:05:54.44,Default,,0,0,0,,[Groaning and mumbling]
+Dialogue: 0,0:06:00.60,0:06:01.83,Default,,0,0,0,,[Gasps]
+Dialogue: 0,0:06:07.47,0:06:09.00,Default,,0,0,0,,It's showtime.
+Dialogue: 0,0:06:09.00,0:06:11.30,Default,,0,0,0,,Lexi: Any sign of more\Nmeteor showers, duck?
+Dialogue: 0,0:06:11.30,0:06:13.37,Default,,0,0,0,,Nope, but the fit\Nand handsome superhero
+Dialogue: 0,0:06:13.37,0:06:15.27,Default,,0,0,0,,stands calm, yet focused,
+Dialogue: 0,0:06:15.27,0:06:16.70,Default,,0,0,0,,confident that should\Ndanger arise,
+Dialogue: 0,0:06:16.70,0:06:18.47,Default,,0,0,0,,he's ready to protect\Nthe lives of his...
+Dialogue: 0,0:06:18.47,0:06:20.47,Default,,0,0,0,,A simple ``no``\Nwould have done, duck.
+Dialogue: 0,0:06:20.47,0:06:22.14,Default,,0,0,0,,Have you always\Nbeen like this?
+Dialogue: 0,0:06:22.13,0:06:23.30,Default,,0,0,0,,Stoic in my resolve
+Dialogue: 0,0:06:23.30,0:06:25.07,Default,,0,0,0,,to be the best superhero ever?
+Dialogue: 0,0:06:25.07,0:06:26.30,Default,,0,0,0,,Why, yes.
+Dialogue: 0,0:06:26.30,0:06:28.33,Default,,0,0,0,,Seems just like yesterday...
+Dialogue: 0,0:06:28.33,0:06:30.16,Default,,0,0,0,,The bronzed\Nand handsome lifeguard
+Dialogue: 0,0:06:30.17,0:06:32.17,Default,,0,0,0,,sits calm, yet focused,
+Dialogue: 0,0:06:32.17,0:06:33.90,Default,,0,0,0,,confident that\Nshould danger arise,
+Dialogue: 0,0:06:33.90,0:06:35.80,Default,,0,0,0,,he stands ready\Nto protect the lives...
+Dialogue: 0,0:06:35.80,0:06:36.93,Default,,0,0,0,,Yo, duck!
+Dialogue: 0,0:06:36.93,0:06:39.76,Default,,0,0,0,,Get out of my chair\Nand do your job.
+Dialogue: 0,0:06:39.77,0:06:41.37,Default,,0,0,0,,Pool boy.\NOh, yeah.
+Dialogue: 0,0:06:41.37,0:06:43.17,Default,,0,0,0,,And make sure you use the net.
+Dialogue: 0,0:06:43.17,0:06:45.97,Default,,0,0,0,,Whoa... whoa...
+Dialogue: 0,0:06:45.97,0:06:47.04,Default,,0,0,0,,[Mocking]\N``Use the net!
+Dialogue: 0,0:06:47.03,0:06:48.76,Default,,0,0,0,,Use the net!``
+Dialogue: 0,0:06:48.77,0:06:52.37,Default,,0,0,0,,Talk about a waste of talent.
+Dialogue: 0,0:06:52.37,0:06:54.84,Default,,0,0,0,,Egh. Another treasure\Nfrom the deep.
+Dialogue: 0,0:06:54.83,0:06:57.43,Default,,0,0,0,,[Baby cries]\NMama!
+Dialogue: 0,0:06:57.43,0:06:58.86,Default,,0,0,0,,Mine!
+Dialogue: 0,0:06:58.87,0:07:01.77,Default,,0,0,0,,Ugh! Just put me\Nout of my misery!
+Dialogue: 0,0:07:01.77,0:07:03.17,Default,,0,0,0,,Huh?
+Dialogue: 0,0:07:08.07,0:07:09.74,Default,,0,0,0,,I was kidding!\NI was kidding!
+Dialogue: 0,0:07:09.73,0:07:11.70,Default,,0,0,0,,Aah!
+Dialogue: 0,0:07:14.10,0:07:15.90,Default,,0,0,0,,Well, I got to hand it\Nto you, duck.
+Dialogue: 0,0:07:15.90,0:07:17.73,Default,,0,0,0,,You've come a long way\Nsince diaper duty.
+Dialogue: 0,0:07:17.73,0:07:19.20,Default,,0,0,0,,You got that right, toots.
+Dialogue: 0,0:07:19.20,0:07:20.43,Default,,0,0,0,,You got to be fearless
+Dialogue: 0,0:07:20.43,0:07:23.06,Default,,0,0,0,,when you step into\Nthe spotlight like me.
+Dialogue: 0,0:07:23.07,0:07:25.47,Default,,0,0,0,,I know what it's like\Nto be in the spotlight.
+Dialogue: 0,0:07:25.47,0:07:27.47,Default,,0,0,0,,Girl: Welcome, everyone,\Nto this year's tryouts
+Dialogue: 0,0:07:27.47,0:07:30.30,Default,,0,0,0,,for the acmetropolis\Nuniversity spirit squad.
+Dialogue: 0,0:07:30.30,0:07:31.97,Default,,0,0,0,,As you know, the competition
+Dialogue: 0,0:07:31.97,0:07:33.80,Default,,0,0,0,,is particularly tough this year.
+Dialogue: 0,0:07:33.80,0:07:35.90,Default,,0,0,0,,So super good luck to you all.
+Dialogue: 0,0:07:35.90,0:07:39.20,Default,,0,0,0,,First up, Lexi, uh... Bunny?
+Dialogue: 0,0:07:39.20,0:07:40.47,Default,,0,0,0,,[Thinking]\NDon't mess up, Lexi.
+Dialogue: 0,0:07:40.47,0:07:42.14,Default,,0,0,0,,Don't mess up.
+Dialogue: 0,0:07:42.13,0:07:44.23,Default,,0,0,0,,Anytime you're ready.
+Dialogue: 0,0:07:56.07,0:07:57.24,Default,,0,0,0,,[Girls applaud]
+Dialogue: 0,0:07:57.23,0:07:59.26,Default,,0,0,0,,Wow! I've never seen\Nanything like it.
+Dialogue: 0,0:07:59.27,0:08:01.54,Default,,0,0,0,,She's even better than you.
+Dialogue: 0,0:08:01.53,0:08:04.00,Default,,0,0,0,,That was such a cute\Nroutine, Lexi.
+Dialogue: 0,0:08:04.00,0:08:07.70,Default,,0,0,0,,But I'm afraid you don't\Nhave what it takes.
+Dialogue: 0,0:08:07.70,0:08:08.83,Default,,0,0,0,,[Girls groan]
+Dialogue: 0,0:08:10.27,0:08:12.34,Default,,0,0,0,,[Rumbling]\NWhat is that?!
+Dialogue: 0,0:08:13.83,0:08:16.10,Default,,0,0,0,,[Screaming]
+Dialogue: 0,0:08:17.50,0:08:19.20,Default,,0,0,0,,[Gasps]
+Dialogue: 0,0:08:19.20,0:08:22.00,Default,,0,0,0,,I'm ready for\Nthis mission...
+Dialogue: 0,0:08:22.00,0:08:24.90,Default,,0,0,0,,And I know I'll be\Nas brave as you, duck.
+Dialogue: 0,0:08:24.90,0:08:27.67,Default,,0,0,0,,Dare to dream, Lexi.\NDare to dream.
+Dialogue: 0,0:08:27.67,0:08:31.14,Default,,0,0,0,,Ace: So, tech, how you gonna\Nget us up to that big rock?
+Dialogue: 0,0:08:31.13,0:08:33.83,Default,,0,0,0,,Presenting\Nthe tech e. Coyote
+Dialogue: 0,0:08:33.83,0:08:36.76,Default,,0,0,0,,space dream 8000.
+Dialogue: 0,0:08:37.97,0:08:39.90,Default,,0,0,0,,Kind of a little\Nretro, isn't it?
+Dialogue: 0,0:08:39.90,0:08:41.40,Default,,0,0,0,,No. In fact,
+Dialogue: 0,0:08:41.40,0:08:43.27,Default,,0,0,0,,it's just the thing we need
+Dialogue: 0,0:08:43.27,0:08:45.27,Default,,0,0,0,,to destroy that meteor.
+Dialogue: 0,0:08:50.70,0:08:54.23,Default,,0,0,0,,Oh. If only the fellows\Nback at the acme institute
+Dialogue: 0,0:08:54.23,0:08:56.83,Default,,0,0,0,,could see me now.
+Dialogue: 0,0:08:58.27,0:09:00.97,Default,,0,0,0,,Man: Tech, you're\Nkeeping us from lunch.
+Dialogue: 0,0:09:00.97,0:09:03.07,Default,,0,0,0,,Now, are you going\Nto demonstrate
+Dialogue: 0,0:09:03.07,0:09:04.67,Default,,0,0,0,,your senior thesis or not?
+Dialogue: 0,0:09:04.67,0:09:06.90,Default,,0,0,0,,Yes, and you won't be\Ndisappointed, sir.
+Dialogue: 0,0:09:06.90,0:09:10.77,Default,,0,0,0,,Just one last adjustment...
+Dialogue: 0,0:09:10.77,0:09:12.50,Default,,0,0,0,,Oh, for crying out loud!
+Dialogue: 0,0:09:12.50,0:09:13.27,Default,,0,0,0,,Step aside, son.
+Dialogue: 0,0:09:13.27,0:09:14.90,Default,,0,0,0,,I'll turn it on myself.
+Dialogue: 0,0:09:14.90,0:09:17.10,Default,,0,0,0,,Be careful! I installed\Na self-destruct mode
+Dialogue: 0,0:09:17.10,0:09:18.70,Default,,0,0,0,,for extra credit!
+Dialogue: 0,0:09:24.67,0:09:26.40,Default,,0,0,0,,My baby!
+Dialogue: 0,0:09:28.87,0:09:30.04,Default,,0,0,0,,[Coughs]
+Dialogue: 0,0:09:30.03,0:09:31.93,Default,,0,0,0,,I used to think\Nyou were a mad genius.
+Dialogue: 0,0:09:31.93,0:09:34.80,Default,,0,0,0,,Now I think you're\Njust... Mad.
+Dialogue: 0,0:09:34.80,0:09:36.27,Default,,0,0,0,,But it does work.
+Dialogue: 0,0:09:36.27,0:09:38.87,Default,,0,0,0,,If only someone could see that.
+Dialogue: 0,0:09:38.87,0:09:40.47,Default,,0,0,0,,[Rumbling]
+Dialogue: 0,0:09:45.50,0:09:46.73,Default,,0,0,0,,Uhh!
+Dialogue: 0,0:09:49.93,0:09:51.06,Default,,0,0,0,,It'll work.
+Dialogue: 0,0:09:51.07,0:09:52.50,Default,,0,0,0,,I know it.
+Dialogue: 0,0:10:04.13,0:10:05.63,Default,,0,0,0,,Tech: Perfect takeoff.
+Dialogue: 0,0:10:05.63,0:10:07.03,Default,,0,0,0,,Ace: Great job, tech.
+Dialogue: 0,0:10:07.03,0:10:08.73,Default,,0,0,0,,Lexi: It may be retro,\Nbut it's cool.
+Dialogue: 0,0:10:08.73,0:10:11.46,Default,,0,0,0,,Duck: Yeah, cool...\NFor a flying dinner plate.
+Dialogue: 0,0:10:11.47,0:10:14.44,Default,,0,0,0,,Tech: It should be\Na smooth ride from here.
+Dialogue: 0,0:10:15.73,0:10:16.83,Default,,0,0,0,,Tech: Brace yourselves.
+Dialogue: 0,0:10:16.83,0:10:18.50,Default,,0,0,0,,Approaching light meteor shower.
+Dialogue: 0,0:10:18.50,0:10:21.00,Default,,0,0,0,,Duck: Does this feel like\Nwe have a slow ride?
+Dialogue: 0,0:10:21.00,0:10:22.13,Default,,0,0,0,,[Engine sputters]
+Dialogue: 0,0:10:22.13,0:10:23.63,Default,,0,0,0,,Uh, tech, why does it sound like
+Dialogue: 0,0:10:23.63,0:10:24.90,Default,,0,0,0,,the engines just stopped?
+Dialogue: 0,0:10:24.90,0:10:26.80,Default,,0,0,0,,Uh, well, that would be
+Dialogue: 0,0:10:26.80,0:10:28.40,Default,,0,0,0,,because the engines\Njust stopped.
+Dialogue: 0,0:10:28.40,0:10:29.47,Default,,0,0,0,,Ah.
+Dialogue: 0,0:10:29.47,0:10:33.50,Default,,0,0,0,,Duck: I think I just\Nthrew up in my bill.
+Dialogue: 0,0:10:36.10,0:10:37.10,Default,,0,0,0,,Duck: We're doomed!
+Dialogue: 0,0:10:37.10,0:10:38.93,Default,,0,0,0,,Completely and utterly doomed!
+Dialogue: 0,0:10:38.93,0:10:39.90,Default,,0,0,0,,Uhh!
+Dialogue: 0,0:10:39.90,0:10:41.63,Default,,0,0,0,,Rev, log in to the lab.
+Dialogue: 0,0:10:41.63,0:10:43.80,Default,,0,0,0,,Upload a copy of\Nthe control system software
+Dialogue: 0,0:10:43.80,0:10:45.17,Default,,0,0,0,,so we can reboot the system.
+Dialogue: 0,0:10:45.17,0:10:46.27,Default,,0,0,0,,Done, done, and...
+Dialogue: 0,0:10:46.27,0:10:47.24,Default,,0,0,0,,Wait a minute.\NWait a minute.
+Dialogue: 0,0:10:47.23,0:10:48.36,Default,,0,0,0,,Wait a minute... Done.
+Dialogue: 0,0:10:48.37,0:10:51.60,Default,,0,0,0,,[Beeping]
+Dialogue: 0,0:10:54.73,0:10:57.33,Default,,0,0,0,,Duck: Aah!
+Dialogue: 0,0:10:57.33,0:10:58.43,Default,,0,0,0,,Doomed!
+Dialogue: 0,0:10:58.43,0:11:01.23,Default,,0,0,0,,Ok. It's smooth sailing\Nfrom here on out.
+Dialogue: 0,0:11:01.23,0:11:02.43,Default,,0,0,0,,Yeah, yeah, yeah.
+Dialogue: 0,0:11:02.43,0:11:04.06,Default,,0,0,0,,I hope this is the good smooth
+Dialogue: 0,0:11:04.07,0:11:05.64,Default,,0,0,0,,as opposed to the bad smooth.
+Dialogue: 0,0:11:05.63,0:11:07.33,Default,,0,0,0,,Tech: Once we get through\Nthe asteroid belt,
+Dialogue: 0,0:11:07.33,0:11:08.36,Default,,0,0,0,,we should see our target.
+Dialogue: 0,0:11:08.37,0:11:10.57,Default,,0,0,0,,If our target\Ndoesn't see us first.
+Dialogue: 0,0:11:10.57,0:11:12.30,Default,,0,0,0,,You don't have to worry\Nabout that, ace,
+Dialogue: 0,0:11:12.30,0:11:13.60,Default,,0,0,0,,because tech has plotted\Na course that allows us
+Dialogue: 0,0:11:13.60,0:11:15.30,Default,,0,0,0,,to avoid contact\Nwith any large objects.
+Dialogue: 0,0:11:15.30,0:11:17.13,Default,,0,0,0,,And if anyone can do that,\Nit's my man tech.
+Dialogue: 0,0:11:17.13,0:11:18.56,Default,,0,0,0,,And besides, the statistical\Nprobability of an impact
+Dialogue: 0,0:11:18.57,0:11:20.60,Default,,0,0,0,,even here on the asteroid\Nbelt is fairly minute...
+Dialogue: 0,0:11:20.60,0:11:21.93,Default,,0,0,0,,Uhh!\NAhh!
+Dialogue: 0,0:11:21.93,0:11:23.66,Default,,0,0,0,,You wanna recheck those numbers?
+Dialogue: 0,0:11:23.67,0:11:25.20,Default,,0,0,0,,All: Uhh! Whoa!
+Dialogue: 0,0:11:25.20,0:11:27.70,Default,,0,0,0,,Then, uh, recheck\Nas to why those rocks
+Dialogue: 0,0:11:27.70,0:11:29.23,Default,,0,0,0,,are using us as a punching bag!
+Dialogue: 0,0:11:29.23,0:11:31.90,Default,,0,0,0,,Everyone, into your\Ninter-cosmic spacesuits.
+Dialogue: 0,0:11:31.90,0:11:33.27,Default,,0,0,0,,Do we get our choice of colors?
+Dialogue: 0,0:11:33.27,0:11:36.24,Default,,0,0,0,,Well, no, but it will\Nkeep you from imploding.
+Dialogue: 0,0:11:39.50,0:11:40.77,Default,,0,0,0,,Voila.
+Dialogue: 0,0:11:40.77,0:11:42.70,Default,,0,0,0,,And it locks in freshness.
+Dialogue: 0,0:11:48.93,0:11:51.06,Default,,0,0,0,,Wait a sec.\NWhere's slam?
+Dialogue: 0,0:11:51.07,0:11:53.84,Default,,0,0,0,,He's already outside,\Nslammin' away.
+Dialogue: 0,0:11:53.83,0:11:56.50,Default,,0,0,0,,Uhh! Uhh! Uhh!
+Dialogue: 0,0:11:56.50,0:11:58.83,Default,,0,0,0,,Fore!
+Dialogue: 0,0:11:58.83,0:12:00.30,Default,,0,0,0,,Five!
+Dialogue: 0,0:12:00.30,0:12:01.90,Default,,0,0,0,,Lexi: I haven't seen slam\Nhave this much fun
+Dialogue: 0,0:12:01.90,0:12:03.07,Default,,0,0,0,,since his old days\Nin the wrestling ring.
+Dialogue: 0,0:12:03.07,0:12:04.87,Default,,0,0,0,,Batter! Batter! Batter!\NSwing, batter!
+Dialogue: 0,0:12:04.87,0:12:07.27,Default,,0,0,0,,Ace: Heads up, slam!
+Dialogue: 0,0:12:11.13,0:12:13.10,Default,,0,0,0,,[Bell rings]
+Dialogue: 0,0:12:13.10,0:12:16.10,Default,,0,0,0,,And now, this week's\Nragin' fight night
+Dialogue: 0,0:12:16.10,0:12:17.27,Default,,0,0,0,,of the millennium!
+Dialogue: 0,0:12:17.27,0:12:20.74,Default,,0,0,0,,Your favorite,\NCarlos the conqueror!
+Dialogue: 0,0:12:20.73,0:12:22.13,Default,,0,0,0,,[Cheering]
+Dialogue: 0,0:12:22.13,0:12:24.93,Default,,0,0,0,,Versus the terror\Nfrom somewhere,
+Dialogue: 0,0:12:24.93,0:12:26.93,Default,,0,0,0,,twisted spinner!
+Dialogue: 0,0:12:26.93,0:12:28.76,Default,,0,0,0,,[Growls]
+Dialogue: 0,0:12:30.90,0:12:32.40,Default,,0,0,0,,[French accent]\NRemember, fuzzball,
+Dialogue: 0,0:12:32.40,0:12:35.77,Default,,0,0,0,,make it look good\Nwhen you lose.
+Dialogue: 0,0:12:35.77,0:12:37.47,Default,,0,0,0,,[Mumbles] Win!
+Dialogue: 0,0:12:37.47,0:12:38.44,Default,,0,0,0,,[Bell rings]
+Dialogue: 0,0:12:38.43,0:12:40.66,Default,,0,0,0,,Just take the fall,\Nyou furry fathead!
+Dialogue: 0,0:12:40.67,0:12:41.97,Default,,0,0,0,,[Growls, mumbles]
+Dialogue: 0,0:12:41.97,0:12:44.44,Default,,0,0,0,,Oh, excuse me.
+Dialogue: 0,0:12:44.43,0:12:47.23,Default,,0,0,0,,Mr. Fathead!
+Dialogue: 0,0:12:47.23,0:12:49.30,Default,,0,0,0,,[Growls, mumbles]
+Dialogue: 0,0:12:52.60,0:12:54.47,Default,,0,0,0,,[Growls, yells]
+Dialogue: 0,0:12:56.13,0:12:57.70,Default,,0,0,0,,Crush him! Crush him!
+Dialogue: 0,0:13:03.33,0:13:07.46,Default,,0,0,0,,Slam: Huh?\N[Mumbles]
+Dialogue: 0,0:13:07.47,0:13:09.27,Default,,0,0,0,,All right, slugger.
+Dialogue: 0,0:13:09.27,0:13:10.07,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:13:10.07,0:13:11.80,Default,,0,0,0,,Way to save the day.
+Dialogue: 0,0:13:11.80,0:13:14.23,Default,,0,0,0,,Let's get him back in the ship.
+Dialogue: 0,0:13:17.40,0:13:18.80,Default,,0,0,0,,Lexi: Meteor straight ahead.
+Dialogue: 0,0:13:22.00,0:13:25.67,Default,,0,0,0,,Yeah, and it's big!
+Dialogue: 0,0:13:25.67,0:13:27.80,Default,,0,0,0,,Duck: Are you sure\Nwe can destroy that thing?
+Dialogue: 0,0:13:27.80,0:13:31.17,Default,,0,0,0,,Yes. To insure destruction\Nbefore it reaches acmetropolis,
+Dialogue: 0,0:13:31.17,0:13:32.77,Default,,0,0,0,,I've designed this device
+Dialogue: 0,0:13:32.77,0:13:36.14,Default,,0,0,0,,which will amplify ace's\Nlaser by a full factor of,
+Dialogue: 0,0:13:36.13,0:13:37.56,Default,,0,0,0,,you guessed it, googol.
+Dialogue: 0,0:13:37.57,0:13:38.60,Default,,0,0,0,,A goo wha?
+Dialogue: 0,0:13:38.60,0:13:40.07,Default,,0,0,0,,A googol is a numeral\None followed by
+Dialogue: 0,0:13:40.07,0:13:41.30,Default,,0,0,0,,100 zeros and was invented by
+Dialogue: 0,0:13:41.30,0:13:42.27,Default,,0,0,0,,American mathematician\NEdward kasner,
+Dialogue: 0,0:13:42.27,0:13:43.84,Default,,0,0,0,,born 1878, died 1955.
+Dialogue: 0,0:13:43.83,0:13:45.06,Default,,0,0,0,,And the reason\Nthey call it a googol
+Dialogue: 0,0:13:45.07,0:13:46.24,Default,,0,0,0,,is because kasner\Nasked his nephew Melvin,
+Dialogue: 0,0:13:46.23,0:13:47.56,Default,,0,0,0,,who was then\N8 years old at the time,
+Dialogue: 0,0:13:47.57,0:13:49.00,Default,,0,0,0,,what name he would give\Na really big number.
+Dialogue: 0,0:13:49.00,0:13:51.27,Default,,0,0,0,,Ok! Yawn!\NReally bored now. Stop.
+Dialogue: 0,0:13:55.67,0:13:57.60,Default,,0,0,0,,Here goes nothin'!
+Dialogue: 0,0:14:01.70,0:14:04.27,Default,,0,0,0,,Whoa!\NAce, you did it.
+Dialogue: 0,0:14:04.27,0:14:07.20,Default,,0,0,0,,Whoa! Ace,\Nyou didn't do it.
+Dialogue: 0,0:14:07.20,0:14:10.73,Default,,0,0,0,,That blast only peeled off\Na layer of atmospheric dust.
+Dialogue: 0,0:14:10.73,0:14:12.06,Default,,0,0,0,,Impossible!
+Dialogue: 0,0:14:12.07,0:14:14.07,Default,,0,0,0,,Maybe, tech, maybe.\NBut if we don't find
+Dialogue: 0,0:14:14.07,0:14:15.17,Default,,0,0,0,,some other way\Nto stop that thing,
+Dialogue: 0,0:14:15.17,0:14:16.64,Default,,0,0,0,,acmetropolis is gonna be
+Dialogue: 0,0:14:16.63,0:14:18.83,Default,,0,0,0,,nothing but a bigpile\Nof atmospheric dust.
+Dialogue: 0,0:14:21.47,0:14:22.90,Default,,0,0,0,,Lexi: Guys, we've gotta\Ntake out that meteor
+Dialogue: 0,0:14:22.90,0:14:24.57,Default,,0,0,0,,before it hits acmetropolis.
+Dialogue: 0,0:14:24.57,0:14:25.80,Default,,0,0,0,,No more acmetropolis?
+Dialogue: 0,0:14:25.80,0:14:28.23,Default,,0,0,0,,No more gloomy purple skies!
+Dialogue: 0,0:14:28.23,0:14:30.63,Default,,0,0,0,,Oh, sadness!\NOh, woe!
+Dialogue: 0,0:14:30.63,0:14:34.30,Default,,0,0,0,,[Weeps loudly]
+Dialogue: 0,0:14:34.30,0:14:36.53,Default,,0,0,0,,So, what planet\Ndo we move to next?
+Dialogue: 0,0:14:36.53,0:14:37.43,Default,,0,0,0,,Uh, tech,
+Dialogue: 0,0:14:37.43,0:14:39.40,Default,,0,0,0,,something's screwy out here...
+Dialogue: 0,0:14:39.40,0:14:40.77,Default,,0,0,0,,Besides him.
+Dialogue: 0,0:14:40.77,0:14:42.80,Default,,0,0,0,,First, the saucer conked out.
+Dialogue: 0,0:14:42.80,0:14:44.87,Default,,0,0,0,,Then those asteroids\Ncame after us.
+Dialogue: 0,0:14:44.87,0:14:46.24,Default,,0,0,0,,And now, that hunk of rock
+Dialogue: 0,0:14:46.23,0:14:48.00,Default,,0,0,0,,turns out to be laser-proof.
+Dialogue: 0,0:14:48.00,0:14:49.53,Default,,0,0,0,,Time for plan ``b``.
+Dialogue: 0,0:14:49.53,0:14:51.96,Default,,0,0,0,,Next time, let's start\Nwith plan ``b``.
+Dialogue: 0,0:14:51.97,0:14:53.37,Default,,0,0,0,,We land on the meteor,
+Dialogue: 0,0:14:53.37,0:14:55.50,Default,,0,0,0,,plant some charges\Nat precise stress points,
+Dialogue: 0,0:14:55.50,0:14:57.50,Default,,0,0,0,,and then escape\Nbefore the big ka-boom.
+Dialogue: 0,0:14:57.50,0:14:59.60,Default,,0,0,0,,Rev: Ok. Everyone\Nput on your inter-cockpit
+Dialogue: 0,0:14:59.60,0:15:00.30,Default,,0,0,0,,spacesuits. Come on.
+Dialogue: 0,0:15:00.30,0:15:02.13,Default,,0,0,0,,Okey-dokey, rev, baby.
+Dialogue: 0,0:15:02.13,0:15:03.63,Default,,0,0,0,,You're the fastest.
+Dialogue: 0,0:15:03.63,0:15:05.06,Default,,0,0,0,,So, we're counting on you
+Dialogue: 0,0:15:05.07,0:15:06.30,Default,,0,0,0,,to plant most of the charges.
+Dialogue: 0,0:15:06.30,0:15:07.40,Default,,0,0,0,,You can count on me, ace.
+Dialogue: 0,0:15:07.40,0:15:08.70,Default,,0,0,0,,They don't call me\Nthe speed demon
+Dialogue: 0,0:15:08.70,0:15:10.00,Default,,0,0,0,,of acmetropolis for nothing.
+Dialogue: 0,0:15:10.00,0:15:11.17,Default,,0,0,0,,But of course, I haven't\Nalways been the fastest,
+Dialogue: 0,0:15:11.17,0:15:12.74,Default,,0,0,0,,but that's another story.
+Dialogue: 0,0:15:12.73,0:15:14.66,Default,,0,0,0,,It happened a long, long, long,
+Dialogue: 0,0:15:14.67,0:15:16.00,Default,,0,0,0,,long, long,\Nlong, long,\Nlong time ago.
+Dialogue: 0,0:15:16.00,0:15:17.23,Default,,0,0,0,,We guarantee a free lunch
+Dialogue: 0,0:15:17.23,0:15:18.83,Default,,0,0,0,,if they don't get their\Norder in 30 minutes.
+Dialogue: 0,0:15:18.83,0:15:20.36,Default,,0,0,0,,You got 5 minutes left\Nto get it there.
+Dialogue: 0,0:15:20.37,0:15:22.47,Default,,0,0,0,,Otherwise, I take it\Nout of your pay.
+Dialogue: 0,0:15:22.47,0:15:24.77,Default,,0,0,0,,Don't you worry,\Ncookie. I'm on it.
+Dialogue: 0,0:15:24.77,0:15:28.50,Default,,0,0,0,,Rocket blades don't fail me now.
+Dialogue: 0,0:15:34.73,0:15:36.00,Default,,0,0,0,,Quick wrap sandwich shack.
+Dialogue: 0,0:15:36.00,0:15:37.37,Default,,0,0,0,,We deliver in 30 minutes\Nor you eat...
+Dialogue: 0,0:15:37.37,0:15:38.47,Default,,0,0,0,,For free.
+Dialogue: 0,0:15:38.47,0:15:41.34,Default,,0,0,0,,My watch says one minute\Npast 12:00. You're late.
+Dialogue: 0,0:15:41.33,0:15:42.93,Default,,0,0,0,,Your watch must be fast\Nbecause...
+Dialogue: 0,0:15:42.93,0:15:45.03,Default,,0,0,0,,Better move faster next time.
+Dialogue: 0,0:15:45.03,0:15:46.10,Default,,0,0,0,,But...
+Dialogue: 0,0:15:46.10,0:15:47.20,Default,,0,0,0,,But I won't get paid.
+Dialogue: 0,0:15:47.20,0:15:49.60,Default,,0,0,0,,[Rumbling]\N[Gasps]
+Dialogue: 0,0:15:52.03,0:15:53.23,Default,,0,0,0,,[Thinking]\NI'm faster now,
+Dialogue: 0,0:15:53.23,0:15:55.20,Default,,0,0,0,,and I can't fail.
+Dialogue: 0,0:15:55.20,0:15:57.60,Default,,0,0,0,,You won't have\Nto dock my pay\Nthis time, cookie.
+Dialogue: 0,0:15:57.60,0:15:58.80,Default,,0,0,0,,Uh, who's cookie?
+Dialogue: 0,0:15:58.80,0:16:01.07,Default,,0,0,0,,What? Who?\NI mean ace.
+Dialogue: 0,0:16:04.00,0:16:06.47,Default,,0,0,0,,Ace: Everybody,\Nyou know what to do.
+Dialogue: 0,0:16:06.47,0:16:09.84,Default,,0,0,0,,Duck: It it too late\Nfor plan ``c``?
+Dialogue: 0,0:16:18.90,0:16:21.83,Default,,0,0,0,,``X`` marks the spot\Nto the big kaboom.
+Dialogue: 0,0:16:22.97,0:16:24.90,Default,,0,0,0,,Now the brave space ranger
+Dialogue: 0,0:16:24.90,0:16:26.90,Default,,0,0,0,,precisely positions his charges.
+Dialogue: 0,0:16:26.90,0:16:28.80,Default,,0,0,0,,If he's off by even one micron,
+Dialogue: 0,0:16:28.80,0:16:32.70,Default,,0,0,0,,the entire mission will fail.
+Dialogue: 0,0:16:39.43,0:16:40.66,Default,,0,0,0,,Yipes!
+Dialogue: 0,0:16:41.53,0:16:43.26,Default,,0,0,0,,Ha ha! Whoa! Missed me!
+Dialogue: 0,0:16:43.27,0:16:44.84,Default,,0,0,0,,I'm quacking out of here!
+Dialogue: 0,0:16:48.33,0:16:51.70,Default,,0,0,0,,Ok. No air.\NBad idea.
+Dialogue: 0,0:16:53.63,0:16:56.83,Default,,0,0,0,,Ha ha!\NNow, where was I?
+Dialogue: 0,0:16:56.83,0:16:57.80,Default,,0,0,0,,Oh, yeah.
+Dialogue: 0,0:16:57.80,0:17:00.13,Default,,0,0,0,,Uhh! Ha!\NLet go of my suit!
+Dialogue: 0,0:17:00.13,0:17:02.63,Default,,0,0,0,,Ok. Let's get these\Nbabies planted.
+Dialogue: 0,0:17:02.63,0:17:03.80,Default,,0,0,0,,[Chuckles]
+Dialogue: 0,0:17:05.90,0:17:08.40,Default,,0,0,0,,It's that cosmic\Nenergy again!
+Dialogue: 0,0:17:08.40,0:17:09.80,Default,,0,0,0,,[Grunts]
+Dialogue: 0,0:17:09.80,0:17:12.73,Default,,0,0,0,,Don't move!\NI'll save ya!
+Dialogue: 0,0:17:15.53,0:17:18.33,Default,,0,0,0,,[Grunts and yells]
+Dialogue: 0,0:17:24.27,0:17:26.74,Default,,0,0,0,,Time to blast you out of orbit.
+Dialogue: 0,0:17:33.87,0:17:34.97,Default,,0,0,0,,[Beeping]
+Dialogue: 0,0:17:34.97,0:17:36.10,Default,,0,0,0,,[Whooshing sound]
+Dialogue: 0,0:17:36.10,0:17:37.70,Default,,0,0,0,,What was that?
+Dialogue: 0,0:17:43.87,0:17:45.57,Default,,0,0,0,,[Gasps]
+Dialogue: 0,0:17:52.43,0:17:53.66,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:17:56.63,0:17:57.96,Default,,0,0,0,,[Beeping]
+Dialogue: 0,0:17:57.97,0:17:59.97,Default,,0,0,0,,Uh-oh. That energy field\Ntriggered the countdown.
+Dialogue: 0,0:17:59.97,0:18:01.60,Default,,0,0,0,,Be right back.
+Dialogue: 0,0:18:01.60,0:18:04.07,Default,,0,0,0,,Rev, get rid of that!\NIt's set to blow!
+Dialogue: 0,0:18:04.07,0:18:05.50,Default,,0,0,0,,You got it.
+Dialogue: 0,0:18:07.77,0:18:09.07,Default,,0,0,0,,Oh, dear.
+Dialogue: 0,0:18:10.80,0:18:12.57,Default,,0,0,0,,Whoa! Did you see that?\NIt stopped in mid-air.\NMan, tech,
+Dialogue: 0,0:18:12.57,0:18:14.17,Default,,0,0,0,,it was that strange\Ncosmic energy.
+Dialogue: 0,0:18:14.17,0:18:15.54,Default,,0,0,0,,It somehow knocked\Nthe charges off course.
+Dialogue: 0,0:18:15.53,0:18:16.66,Default,,0,0,0,,How do you explain that?\NBut really, tech,
+Dialogue: 0,0:18:16.67,0:18:17.67,Default,,0,0,0,,thanks for saving my life.
+Dialogue: 0,0:18:17.67,0:18:18.77,Default,,0,0,0,,A pleasure as always.
+Dialogue: 0,0:18:20.87,0:18:22.00,Default,,0,0,0,,Tech, you put\Nthe boom in kaboom.
+Dialogue: 0,0:18:22.00,0:18:24.07,Default,,0,0,0,,Hey, uh, duck,\Ncare to join us?
+Dialogue: 0,0:18:24.07,0:18:26.74,Default,,0,0,0,,Ha ha ha!\NI'll be right there.
+Dialogue: 0,0:18:26.73,0:18:28.60,Default,,0,0,0,,Yeeaaaa!
+Dialogue: 0,0:18:31.97,0:18:33.77,Default,,0,0,0,,The other charges\Nare about to blow.
+Dialogue: 0,0:18:34.77,0:18:36.40,Default,,0,0,0,,Ace: Duck!
+Dialogue: 0,0:18:54.47,0:18:56.47,Default,,0,0,0,,Well, what do you know,\Nit worked.
+Dialogue: 0,0:18:56.47,0:18:58.87,Default,,0,0,0,,You say that\Nlike you're surprised.
+Dialogue: 0,0:18:58.87,0:19:01.07,Default,,0,0,0,,Congratulations, team.
+Dialogue: 0,0:19:01.07,0:19:02.44,Default,,0,0,0,,Acmetropolis is breathing
+Dialogue: 0,0:19:02.43,0:19:05.06,Default,,0,0,0,,a very big sigh\Nof relief right now.
+Dialogue: 0,0:19:05.07,0:19:06.40,Default,,0,0,0,,Hey there, boss lady.
+Dialogue: 0,0:19:06.40,0:19:07.97,Default,,0,0,0,,Didn't think we could\Ndo it, huh?
+Dialogue: 0,0:19:07.97,0:19:11.77,Default,,0,0,0,,Oh, duck! I've always\Nhad faith in the team.
+Dialogue: 0,0:19:11.77,0:19:13.17,Default,,0,0,0,,Well, most of the team.
+Dialogue: 0,0:19:13.17,0:19:15.34,Default,,0,0,0,,Huh. Mission may be\Naccomplished,
+Dialogue: 0,0:19:15.33,0:19:17.36,Default,,0,0,0,,but this whole thing\Nhas got me thinking.
+Dialogue: 0,0:19:17.37,0:19:19.47,Default,,0,0,0,,What was that cosmic energy?
+Dialogue: 0,0:19:19.47,0:19:21.30,Default,,0,0,0,,There's something\Nbig going on,
+Dialogue: 0,0:19:21.30,0:19:26.23,Default,,0,0,0,,something really,\Nreally big.
+Dialogue: 0,0:19:29.07,0:19:32.10,Default,,0,0,0,,Twice I have attempted\Nto destroy acmetropolis.
+Dialogue: 0,0:19:32.10,0:19:36.00,Default,,0,0,0,,The first time, I\Nmisjudged the meteor's affect.
+Dialogue: 0,0:19:36.00,0:19:38.43,Default,,0,0,0,,The second attempt\Nwas just demolished
+Dialogue: 0,0:19:38.43,0:19:41.80,Default,,0,0,0,,by those so-called acme heroes!
+Dialogue: 0,0:19:41.80,0:19:43.53,Default,,0,0,0,,But the third time...
+Dialogue: 0,0:19:43.53,0:19:46.96,Default,,0,0,0,,The third time\Nwill be the charm.
+Dialogue: 0,0:19:46.97,0:19:50.37,Default,,0,0,0,,[Evil laugh]
